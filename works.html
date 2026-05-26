@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="株式会社〇〇工務店の施工事例一覧。外壁塗装、屋根工事、リフォーム、設備工事の実績を掲載しています。">
+  <title>施工事例｜株式会社〇〇工務店</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="株式会社〇〇工務店 トップへ">
+        <span class="logo-icon"><i class="fa-solid fa-helmet-safety" aria-hidden="true"></i></span>
+        <span>株式会社〇〇工務店</span>
+      </a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle">
+      <label class="hamburger" for="nav-toggle" aria-label="メニューを開閉">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </label>
+      <nav class="global-nav" aria-label="グローバルナビゲーション">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">トップ</a></li>
+          <li><a class="nav-link" href="service.html">事業紹介</a></li>
+          <li><a class="nav-link is-active" href="works.html">施工事例</a></li>
+          <li><a class="nav-link" href="company.html">会社概要</a></li>
+          <li><a class="nav-link nav-link--button" href="contact.html">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>施工事例</h1>
+        <p class="breadcrumb"><a href="index.html">ホーム</a> &gt; 施工事例</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container works-filter-wrap">
+        <div class="filter-tabs" aria-label="施工事例フィルター">
+          <input type="radio" name="works-filter" id="filter-all" checked>
+          <label for="filter-all">すべて</label>
+          <input type="radio" name="works-filter" id="filter-wall">
+          <label for="filter-wall">外壁塗装</label>
+          <input type="radio" name="works-filter" id="filter-roof">
+          <label for="filter-roof">屋根工事</label>
+          <input type="radio" name="works-filter" id="filter-reform">
+          <label for="filter-reform">リフォーム</label>
+          <input type="radio" name="works-filter" id="filter-facility">
+          <label for="filter-facility">設備工事</label>
+        </div>
+
+        <div class="works-page-grid">
+          <article class="work-card" data-category="wall">
+            <div class="img-placeholder" data-img-id="img-301">img-301 / 外壁塗装</div>
+            <div class="work-card-body">
+              <span class="tag">外壁塗装</span>
+              <h3>横浜市中区 外壁塗装工事</h3>
+              <p>外壁の汚れと細かなひびを補修し、耐候性の高い塗料で仕上げました。</p>
+            </div>
+          </article>
+          <article class="work-card" data-category="roof">
+            <div class="img-placeholder" data-img-id="img-302">img-302 / 屋根工事</div>
+            <div class="work-card-body">
+              <span class="tag">屋根工事</span>
+              <h3>川崎市幸区 屋根カバー工法</h3>
+              <p>既存屋根の状態を確認し、軽量屋根材で住まいへの負担を抑えました。</p>
+            </div>
+          </article>
+          <article class="work-card" data-category="reform">
+            <div class="img-placeholder" data-img-id="img-303">img-303 / リフォーム</div>
+            <div class="work-card-body">
+              <span class="tag">リフォーム</span>
+              <h3>横浜市都筑区 キッチン改修</h3>
+              <p>収納量と動線を見直し、毎日の料理がしやすい空間に整えました。</p>
+            </div>
+          </article>
+          <article class="work-card" data-category="facility">
+            <div class="img-placeholder" data-img-id="img-304">img-304 / 設備工事</div>
+            <div class="work-card-body">
+              <span class="tag">設備工事</span>
+              <h3>川崎市高津区 給湯器交換</h3>
+              <p>既存配管を確認し、省エネ性能に配慮した給湯器へ交換しました。</p>
+            </div>
+          </article>
+          <article class="work-card" data-category="wall">
+            <div class="img-placeholder" data-img-id="img-305">img-305 / 外壁塗装</div>
+            <div class="work-card-body">
+              <span class="tag">外壁塗装</span>
+              <h3>横浜市港南区 外壁・付帯部塗装</h3>
+              <p>雨どい、破風板、軒天までまとめて施工し、外観を引き締めました。</p>
+            </div>
+          </article>
+          <article class="work-card" data-category="roof">
+            <div class="img-placeholder" data-img-id="img-306">img-306 / 屋根工事</div>
+            <div class="work-card-body">
+              <span class="tag">屋根工事</span>
+              <h3>横浜市鶴見区 雨漏り補修</h3>
+              <p>雨水の侵入箇所を特定し、部分補修と防水処理を行いました。</p>
+            </div>
+          </article>
+          <article class="work-card" data-category="reform">
+            <div class="img-placeholder" data-img-id="img-307">img-307 / リフォーム</div>
+            <div class="work-card-body">
+              <span class="tag">リフォーム</span>
+              <h3>川崎市多摩区 浴室リフォーム</h3>
+              <p>断熱性と清掃性を重視した浴室へ更新し、使い勝手を高めました。</p>
+            </div>
+          </article>
+          <article class="work-card" data-category="facility">
+            <div class="img-placeholder" data-img-id="img-308">img-308 / 設備工事</div>
+            <div class="work-card-body">
+              <span class="tag">設備工事</span>
+              <h3>横浜市磯子区 照明交換工事</h3>
+              <p>室内照明をLEDへ交換し、明るさと省エネ性を両立しました。</p>
+            </div>
+          </article>
+          <article class="work-card" data-category="wall">
+            <div class="img-placeholder" data-img-id="img-309">img-309 / 外壁塗装</div>
+            <div class="work-card-body">
+              <span class="tag">外壁塗装</span>
+              <h3>川崎市宮前区 外壁塗り替え</h3>
+              <p>周辺の街並みに馴染む色を選び、落ち着いた印象に仕上げました。</p>
+            </div>
+          </article>
+          <article class="work-card" data-category="reform">
+            <div class="img-placeholder" data-img-id="img-310">img-310 / リフォーム</div>
+            <div class="work-card-body">
+              <span class="tag">リフォーム</span>
+              <h3>横浜市旭区 内装リフォーム</h3>
+              <p>壁紙と床材を張り替え、明るく清潔感のある居室に整えました。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-info">
+        <p class="footer-title">株式会社〇〇工務店</p>
+        <p>〒000-0000 神奈川県横浜市中区〇〇 1-2-3</p>
+        <p>TEL：045-000-0000</p>
+        <p>営業時間：9:00〜18:00（日曜・祝日休み）</p>
+      </div>
+      <ul class="footer-nav">
+        <li><a href="index.html">トップ</a></li>
+        <li><a href="service.html">事業紹介</a></li>
+        <li><a href="works.html">施工事例</a></li>
+        <li><a href="company.html">会社概要</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+    </div>
+    <p class="copyright">&copy; 2026 株式会社〇〇工務店. All Rights Reserved.</p>
+  </footer>
+
+  <a class="fixed-cta" href="contact.html"><i class="fa-regular fa-envelope" aria-hidden="true"></i>お問い合わせはこちら</a>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
